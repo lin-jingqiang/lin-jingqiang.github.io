@@ -35,6 +35,7 @@
 1. Jiwu Jing, Peng Liu, Dengguo Feng, Ji Xiang, Neng Gao, *Jingqiang Lin*, "ARECA: A Highly Attack Resilient Certification Authority", **ACM Workshop on Survivable and Self-Regenerative Systems (SSRS)**, in conjunction with 10th ACM Conference on Computer and Communications Security (CCS), pp. 53-63, 2003.
 
 ### Authentication, Anonymity and Privacy
+1. Xinyi Liu, Bingyu Li, *Jingqiang Lin*, Zhenyu Chen, Lingyun Ying, Pengyu Yuan, Shushang Wen, Jian Mao, "Exploring QUIC Security in the Wild: A Large-Scale Measurement of Protocol-Specific Features", **36th USENIX Security Symposium**, 2027.
 1. Yijia Fang, Bingyu Li, Luchao Jin, *Jingqiang Lin*, Mingxun Zhou, Zhijintong Zhang, Linghui Li, Qianhong Wu, "OrionLink: Single Sign-On with Oblivious Identity Brokers", **34th ISOC Network and Distributed System Security Symposium (NDSS)**, 2027.
 1. Shushang Wen, Yuxiang Shen, Liye Zhao, Ziqian Wang, Wei Wang, *Jingqiang Lin*, "A Security Analysis of Built-in Provider Configuration Lists in Mobile Email Clients", **31st European Symposium on Research in Computer Security (ESORICS)**, 2026.
 1. Minzhe He, Guangzheng Li, *Jingqiang Lin*, Zhengfu Han, Zheng Yuan, "Towards the Security of Host Key Verification by SSH Clients", **7th International Workshop on Secure Cryptographic Implementations and Engineering (SCIEN)**, in conjunction with 22nd International Conference on Information Security and Cryptology (Inscrypt), 2026.
@@ -104,6 +105,7 @@
 
 ### High-performance Cryptographic Implementation
 1. Yijing Ning, Jiankuo Dong, Tian Zhou, Fangyu Zheng, Guang Fan, Mingzhe Zhang, *Jingqiang Lin*, "FORGE: FAFFT-Optimized Ring Arithmetic for GPU Execution of HQC and BIKE", **33rd IEEE International Symposium on High-Performance Computer Architecture (HPCA)**, 2027.
+1. Kai Sun, Fangyu Zheng, Yi Bian, Tian Zhou, Jiankuo Dong, Lili Gao, Guang Fan, Yuewu Wang, *Jingqiang Lin*, Jiwu Jing, "Bridging the Parallelism Gap: DPU-Enabled GPU Acceleration for Post-Quantum Cryptographic Services", **36th USENIX Security Symposium**, 2027.
 1. Jiankuo Dong, Yuze Hou, Shiqin Wang, Letian Sha, Fu Xiao, Zhenjiang Dong, *Jingqiang Lin*, "HIGH: Harnessing GPU Parallelism for Optimized HQC Performance", **IEEE Transactions on Computers**, accepted.
 1. Jiankuo Dong, Qingbo Ye, Sheng Lu, Liming Feng, Zhenjiang Dong, *Jingqiang Lin*, Fu Xiao, "HPS: Speeding Up Paillier Homomorphic Cryptosystem on GPU", **IEEE Transactions on Computers**, accepted.
 1. Yi Bian, Fangyu Zheng, Jiankuo Dong, Yuewu Wang, *Jingqiang Lin*, Jiwu Jing, "F-STORM: Spinning NTT-unfriendly Lattices on Tensor Cores via Negacyclic Tensorization", **IEEE Transactions on Information Forensics and Security (TIFS)**, 2026.
