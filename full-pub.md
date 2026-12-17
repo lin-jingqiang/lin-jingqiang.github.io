@@ -1,6 +1,7 @@
 ## Full Publication (by area / year)
 
 ### PKI Certificate and TLS/HTTPS
+1. Xinyi Liu, Bingyu Li, *Jingqiang Lin*, Zhenyu Chen, Lingyun Ying, Pengyu Yuan, Shushang Wen, Jian Mao, "Exploring QUIC Security in the Wild: A Large-Scale Measurement of Protocol-Specific Features", **36th USENIX Security Symposium**, 2027.
 1. Liye Zhao, Shushang Wen, *Jingqiang Lin*, "ValidaTor++: Extending HTTP-over-Tor to DoH-over-Tor for MPIC", **IEEE Global Communications Conference (GLOBECOM)**, 2026.
 1. Shushang Wen, Yiming Zhang, Yuxiang Shen, Bingyu Li, Haixin Duan, *Jingqiang Lin*, "Automatic Insecurity: Exploring Email Auto-configuration in the Wild", **32nd ISOC Network and Distributed System Security Symposium (NDSS)**, 2025.
 1. Yuxiang Shen, Wei Wang, Shushang Wen, Yu Fu, Yunhao Jia, *Jingqiang Lin*, "Exploring the Root Store Usage in TLS-based Applications", **21st International Conference on Information Security and Cryptology (Inscrypt)**, 2025.
@@ -35,7 +36,6 @@
 1. Jiwu Jing, Peng Liu, Dengguo Feng, Ji Xiang, Neng Gao, *Jingqiang Lin*, "ARECA: A Highly Attack Resilient Certification Authority", **ACM Workshop on Survivable and Self-Regenerative Systems (SSRS)**, in conjunction with 10th ACM Conference on Computer and Communications Security (CCS), pp. 53-63, 2003.
 
 ### Authentication, Anonymity and Privacy
-1. Xinyi Liu, Bingyu Li, *Jingqiang Lin*, Zhenyu Chen, Lingyun Ying, Pengyu Yuan, Shushang Wen, Jian Mao, "Exploring QUIC Security in the Wild: A Large-Scale Measurement of Protocol-Specific Features", **36th USENIX Security Symposium**, 2027.
 1. Yijia Fang, Bingyu Li, Luchao Jin, *Jingqiang Lin*, Mingxun Zhou, Zhijintong Zhang, Linghui Li, Qianhong Wu, "OrionLink: Single Sign-On with Oblivious Identity Brokers", **34th ISOC Network and Distributed System Security Symposium (NDSS)**, 2027.
 1. Shushang Wen, Yuxiang Shen, Liye Zhao, Ziqian Wang, Wei Wang, *Jingqiang Lin*, "A Security Analysis of Built-in Provider Configuration Lists in Mobile Email Clients", **31st European Symposium on Research in Computer Security (ESORICS)**, 2026.
 1. Minzhe He, Guangzheng Li, *Jingqiang Lin*, Zhengfu Han, Zheng Yuan, "Towards the Security of Host Key Verification by SSH Clients", **7th International Workshop on Secure Cryptographic Implementations and Engineering (SCIEN)**, in conjunction with 22nd International Conference on Information Security and Cryptology (Inscrypt), 2026.
